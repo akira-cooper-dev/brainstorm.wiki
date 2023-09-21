@@ -11,6 +11,6 @@
 - Finalization of project idea will be decided next week
 
 #### Sept 19, 2023 at 12:20 pm
-- Decided our project will focus on creating a web app for brainstorming as a group (much like Mentimeter, where people can write text and vote on the most liked idea)
+- Decided our project will focus on creating a web app for brainstorming as a group (much like Mentimeter, where people can write text and vote on what they prefer)
 - Created GitHub repo and invited all members
 - Rough draft created for project proposal

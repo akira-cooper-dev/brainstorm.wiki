@@ -1,3 +1,5 @@
+### Sprint 1
+
 #### Sept 12, 2023 at 12:30 pm
 - Self introductions; discuss our strengths and weaknesses in regards to programming and software engineering
 - Set up discord server and ensure all members are in it

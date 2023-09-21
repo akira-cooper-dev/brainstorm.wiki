@@ -5,6 +5,5 @@ Welcome to Brainstorm!
 | :-----:         | :-----:         |
 | Akira Cooper    | nagaokakid      |
 | Roland Fehr     | rfehr-creator   |
-| Xin Nie         |                 |
 | Kao Yee Tsung   | Jackson-kao97   |
 | Ravdeep Singh   | singhr27        |

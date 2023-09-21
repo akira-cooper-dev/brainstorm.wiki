@@ -1,25 +1,58 @@
 ### Sprint 1
 
 #### Sept 12, 2023 at 12:30 pm
+Attendance: All
+
+Discussion
 - Self introductions; discuss our strengths and weaknesses in regards to programming and software engineering
 - Set up discord server and ensure all members are in it
 - Discuss available times during the week for future meetings
 - Decided we will likely use Django framework
 
+To-Do
+- Narrow down ideas for project
+- Finalize decision on framework
+- Organize discord (new channels, post resources, etc)
+
 #### Sept 14, 2023 at 12:20 pm
+Attendance: All
+
+Discussion
 - Came up with ideas for project: budget planner, personal goal setter, finding housing for international students, and brainstorm ideas as a group
 - Discussed what we like and do not like about project ideas
 - Confirmed we will use Django framework moving forward
 - Finalization of project idea will be decided next week
 
+To-Do
+- Choose the most preferred project idea out of the ones we suggested today
+- Create GitHub repo
+
 #### Sept 19, 2023 at 12:20 pm
+Attendance: All
+
+Discussion
 - Decided our project will focus on creating a web app for brainstorming as a group (much like Mentimeter, where people can write text and vote on what they prefer)
 - Created GitHub repo and invited all members
 - Rough draft created for project proposal
 
+To-Do
+- Finish project proposal
+- Come up with possible features and user stories
+
 #### Sept 20, 2023 at 8 pm
+Attendance: 3/4
+
+Discussion
 - Decided to switch our framework: Visual Studio (C# and ASP.NET Core 7) for the backend, React for the frontend, and PostgreSQL for database
 - Rough sketches made for architecture diagram
 - Appointed Akira as liaison for TA contact and meetings
 - Created shareable docs for project proposal and architecture diagram
 - Reviewed Sprint 1 rubric and created to-do list in Discord
+
+To-Do
+- Set meeting with TA
+- Project proposal
+- Project powerpoint slides for presentation
+- Architecture diagram
+- New branch for repo w/ visual studio packages
+- User stories as issues on GitHub

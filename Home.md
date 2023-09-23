@@ -1,4 +1,4 @@
-Welcome to Brainstorm!
+Welcome to the Brainstorm wiki!
 
 ### Team Members
 | Name            | GitHub Username |

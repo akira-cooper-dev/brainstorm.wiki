@@ -61,13 +61,13 @@ To-Do
 
 Attendance: All
 
-Discussion:
+Discussion
 - Decided that our project foundation will be to build a chat room with brainstorming capabilities
 - New framework setup: Next.js and React for frontend, C# and ASP.NET for REST API, and MongoDB for database
 - Changes need to be made to project proposal and issues on GitHub to reflect changes in project foundation and framework
 - Overview of what core features we want to include, and how user stories should be written
 
-To-Do:
+To-Do
 - Follow this schedule to complete work before deadlines next week:
     - Sunday -> project proposal
     - Monday -> architecture diagram

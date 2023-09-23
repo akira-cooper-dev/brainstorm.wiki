@@ -1,8 +1,17 @@
-#### Initial Meeting
+### Initial Meeting
 
-Sept 22, 2023 at 2:30 pm
+#### Sept 22, 2023 at 2:30 pm
 
 Attendance: All
+
+Discussion:
+- Explain to TA the focus for our project (an app for brainstorming as a group) and the skills we have individually
+- TA advise: build something more complex as the foundation for our project, like a chat room
+- TA advise for the class presentation: explain the basic idea, how our work can be extended in the future, set of features, and the overall end goal of the project
+- TA advise: MongoDB and CouchBase are valid options for chat room databases, and Next.js would be a good choice for frontend
+
+To-Do:
+- Hold a team meeting to discuss how we should change our project foundation, and set a clear schedule for next week's deadlines
 
 
 

@@ -1,5 +1,5 @@
-### Sprint 1
-
+# SPRINT 1
+---
 #### Sept 12, 2023 at 12:30 pm
 Attendance: All
 
@@ -12,8 +12,8 @@ Discussion
 To-Do
 - Narrow down ideas for project
 - Finalize decision on framework
-- Organize discord (new channels, post resources, etc)
-
+- Organize discord (new channels, post resources, etc.)
+---
 #### Sept 14, 2023 at 12:20 pm
 Attendance: All
 
@@ -26,7 +26,7 @@ Discussion
 To-Do
 - Choose the most preferred project idea out of the ones we suggested today
 - Create GitHub repo
-
+---
 #### Sept 19, 2023 at 12:20 pm
 Attendance: All
 
@@ -38,7 +38,7 @@ Discussion
 To-Do
 - Finish project proposal
 - Come up with possible features and user stories
-
+---
 #### Sept 20, 2023 at 8 pm
 Attendance: 3/4
 
@@ -52,14 +52,28 @@ Discussion
 To-Do
 - Set meeting with TA
 - Project proposal
-- Project powerpoint slides for presentation
+- Project power point slides for presentation
 - Architecture diagram
 - New branch for repo w/ visual studio packages
 - User stories as issues on GitHub
-
+---
 #### Sept 22, 2023 at 3:30 pm
 
 Attendance: All
 
 Discussion:
 - Decided that our project foundation will be to build a chat room with brainstorming capabilities
+- New framework setup: Next.js and React for frontend, C# and ASP.NET for REST API, and MongoDB for database
+- Changes need to be made to project proposal and issues on GitHub to reflect changes in project foundation and framework
+- Overview of what core features we want to include, and how user stories should be written
+
+To-Do:
+- Follow this schedule to complete work before deadlines next week:
+    - Sunday -> project proposal
+    - Monday -> architecture diagram
+    - Tuesday -> presentation slides
+    - Wednesday -> everything on GitHub (issues, README, etc.)
+---
+
+
+

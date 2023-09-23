@@ -56,3 +56,7 @@ To-Do
 - Architecture diagram
 - New branch for repo w/ visual studio packages
 - User stories as issues on GitHub
+
+#### Sept 22, 2023 at 3:30 pm
+
+Attendance: All

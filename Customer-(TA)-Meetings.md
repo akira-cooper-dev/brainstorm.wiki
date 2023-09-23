@@ -5,7 +5,7 @@
 Attendance: All
 
 Discussion:
-- Explain to TA the focus for our project (an app for brainstorming as a group) and the skills we have individually
+- Explain to TA the focus for our project (an app for brainstorming as a group), our 3-tier architecture and the tech we will be using for each layer, and what individual skills we possess
 - TA advise: build something more complex as the foundation for our project, like a chat room
 - TA advise for the class presentation: explain the basic idea, how our work can be extended in the future, set of features, and the overall end goal of the project
 - TA advise: MongoDB and CouchBase are valid options for chat room databases, and Next.js would be a good choice for frontend

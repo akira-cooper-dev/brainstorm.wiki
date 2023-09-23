@@ -60,3 +60,6 @@ To-Do
 #### Sept 22, 2023 at 3:30 pm
 
 Attendance: All
+
+Discussion:
+- Decided that our project foundation will be to build a chat room with brainstorming capabilities

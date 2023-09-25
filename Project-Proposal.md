@@ -1,4 +1,4 @@
-# Project Proposal: Brainstorm™ Web App 
+# Web App Name: Brainstorm™
 
 ## Team Name: Dark Army 
 

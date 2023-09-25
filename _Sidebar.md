@@ -4,3 +4,4 @@ Table of Contents
     * [Team Meetings](https://github.com/nagaokakid/brainstorm/wiki/Team-Meetings)
     * [Customer (TA) Meetings](https://github.com/nagaokakid/brainstorm/wiki/Customer-(TA)-Meetings)
 * [Project Proposal](https://github.com/nagaokakid/brainstorm/wiki/Project-Proposal)
+* [Architecture Diagram](https://github.com/nagaokakid/brainstorm/wiki/Architecture-Diagram)

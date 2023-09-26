@@ -39,9 +39,9 @@ The primary stakeholders of our app are students and work-related teams who need
 
 <br>
 
-### Our Technology 
+### Technology 
 
-We will use a 3-tier architecture: user interface, logic, and data. The user interface for our website will be comprised of Next.js, React.js and Bootstrap, the logic layer (REST API) will be written in C# with ASP.NET Core, and the data layer will make use of MongoDB. The REST API will use services to communicate with the MongoDB database. The REST endpoints will use JSON DTO’s to communicate with the user interface, except for the real-time parts which will use SignalR. Each tier will have its own docker image, so there will be 3 docker images for our testing procedure. 
+We will use a 3-tier architecture: user interface, logic, and data. The user interface for our website will be comprised of React.js and Bootstrap, the logic layer (REST API) will be written in C# with ASP.NET Core, and the data layer will make use of MongoDB. The REST API will use services to communicate with the MongoDB database and send BSON back and forth. The REST endpoints will use JSON DTO’s to communicate with the user interface, except for the real-time parts which will use SignalR. Each tier will have its own docker image, so there will be 3 docker images for our testing procedure. 
 
 <br>
 

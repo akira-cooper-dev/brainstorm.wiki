@@ -78,7 +78,7 @@ Feature 6: Filter ideas within a brainstorming session (Priority: High | Cost Es
 - As a teacher or student, I want to allow group members to share what they think are the pros and cons for each idea generated, so that they are better equipped to decide when it comes time to vote (Priority: Medium | Cost Estimate: 2 Days). 
 - As a student or teacher, I want to be able to conduct multiple rounds within a single brainstorming session, so that my group can keep narrowing down what they think is best (Priority: Medium | Cost Estimate: 1 Day). 
 
-Feature 7: View all chatrooms and past brainstorming sessions (Priority: Medium | Cost Estimate: 3 Days) 
+Feature 7: View all chatrooms and past brainstorming session results (Priority: Medium | Cost Estimate: 3 Days) 
 - As a student or teacher, I want to be able to see all the chatrooms I belong to so I can switch between conversations easily (Priority: Medium | Cost Estimate: 2 Days) 
 - As a student, I want to be able to see the results for all past brainstorming sessions so I can keep a record of activity for group projects (Priority: Low | Cost Estimate: 1 Day). 
 

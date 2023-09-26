@@ -1,8 +1,8 @@
-# App Name: Brainstorm™
+## App Name: Brainstorm™
 
-# Team Name: The Dark Army 
+## Team Name: The Dark Army 
 
-# Team Members: Akira Cooper, Roland Fehr, Kao Yee Tsung, and Ravdeep Singh 
+## Team Members: Akira Cooper, Roland Fehr, Kao Yee Tsung, and Ravdeep Singh 
 
 <br>
 

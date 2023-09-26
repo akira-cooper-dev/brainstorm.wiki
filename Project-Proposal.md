@@ -14,7 +14,7 @@ Producing ideas to solve problems can often be difficult. The Brainstorm™ web 
 
 ### Stakeholders 
 
-The primary stakeholders of our app are students and work-related teams who need a platform to collaborate online as well as teachers wanting to make their courses more interactive. They will benefit from Brainstorm™ by streamlining the brainstorming process and working more effectively as a team. Additionally, the ability to share ideas anonymously can be beneficial for those who aren’t comfortable sharing their ideas out loud and in person. 
+The primary stakeholders of our app are students and work-related teams who need a platform to collaborate online as well as teachers wanting to make their courses more interactive. They will benefit from Brainstorm™ by streamlining the brainstorming process, allowing them to work more effectively as a team. Additionally, the ability to share ideas anonymously can be beneficial for those who aren’t comfortable sharing their ideas out loud and in person.
 
 <br>
 

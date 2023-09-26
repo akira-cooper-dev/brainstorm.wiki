@@ -73,7 +73,7 @@ Feature 5: Create a brainstorming session (Priority: High | Cost Estimate: 5 Day
 - As a student, I want to be able to share my ideas anonymously, because I’m more comfortable sharing ideas without social pressure (Priority: High | Cost Estimate: 1 Day). 
 - As a teacher or student, I want to be able to set a timer for brainstorming sessions to maintain a steady workflow (Priority: Medium | Cost Estimate: 1 Day). 
 
-Feature 6: Filter ideas within a brainstorming session (Priority: High | Cost Estimate: 5 Days) 
+Feature 6: Participate in a brainstorming session (Priority: High | Cost Estimate: 5 Days) 
 - As a teacher or student, I want to be able to run a vote after group members are done brainstorming, so that the group can decide on what ideas they prefer over others (Priority: High | Cost Estimate: 2 Days).  
 - As a teacher or student, I want to allow group members to share what they think are the pros and cons for each idea generated, so that they are better equipped to decide when it comes time to vote (Priority: Medium | Cost Estimate: 2 Days). 
 - As a student or teacher, I want to be able to conduct multiple rounds within a single brainstorming session, so that my group can keep narrowing down what they think is best (Priority: Medium | Cost Estimate: 1 Day). 

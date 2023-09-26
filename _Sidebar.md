@@ -6,3 +6,4 @@ Table of Contents
 * Planning
     * [Project Proposal](https://github.com/nagaokakid/brainstorm/wiki/Project-Proposal)
     * [Architecture Diagram](https://github.com/nagaokakid/brainstorm/wiki/Architecture-Diagram)
+    * [Acceptance Criteria](https://github.com/nagaokakid/brainstorm/wiki/Acceptance-Criteria)

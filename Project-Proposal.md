@@ -33,12 +33,12 @@ The primary stakeholders for this app are students working in a group environmen
     * All users within a room will be provided with a chat box in which they can submit text to communicate with other members in the room.  
 
 5) Create a brainstorming session (Priority: High | Cost Estimate: 5 Days) 
-    * In a chat room, any user can choose to create a brainstorming session where they can generate new ideas and share them anonymously with the rest of the group. Sessions don't require time limits and can be run for as many rounds as the group desires.  
+    * In a chat room, any user can choose to create a brainstorming session. Sessions don't require time limits and can be run for as many rounds as the group desires.  
 
-6) Filter ideas within a brainstorming session (Priority: High | Cost Estimate: 5 Days)  
-    * During a session, ideas that are provided by the group can be reviewed (e.g.: list the pros and cons for each idea) and/or voted on at the end of each round. If the group decides to advance to the next round, ideas that have zero votes will be discarded. 
+6) Participate in a brainstorming session (Priority: High | Cost Estimate: 5 Days)  
+    * During a session, participants can contribute new ideas, offer up critique on ideas (e.g.: list the pros and cons for each idea), and vote on ideas. If the group decides to advance to the next round, ideas that have zero votes will be discarded. 
 
-7) View all chatrooms and past brainstorming sessions (Priority: Medium | Cost Estimate: 3 Days) 
+7) View all chatrooms and past brainstorming session results (Priority: Medium | Cost Estimate: 3 Days) 
     * Users that are logged in will be able to see all the chat rooms they have joined and be able to easily move from one room to another. Also, a history of all the brainstorming sessions for each chat room will be available for viewing. 
 
 8) Non-functional: the ability to respond to 100 users with 1000 requests per minute concurrently 

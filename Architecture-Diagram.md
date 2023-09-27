@@ -1,1 +1,1 @@
-<img width="900" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/afd7fc33-6fd6-4ee0-a725-9f2ac60ba036">
+<img width="900" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/750d175c-57f4-4731-bad1-5e081a83cbf4">

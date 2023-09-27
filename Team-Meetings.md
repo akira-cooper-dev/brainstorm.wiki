@@ -58,7 +58,6 @@ To-Do
 - User stories as issues on GitHub
 ---
 #### Sept 22, 2023 at 3:30 pm
-
 Attendance: All
 
 Discussion
@@ -73,6 +72,23 @@ To-Do
     - Monday -> architecture diagram
     - Tuesday -> presentation slides
     - Wednesday -> everything on GitHub (issues, README, etc.)
+---
+### Sept 26, 2023 at 7 pm
+Attendance: All
+
+Discussion
+- Decided to use only React.js for frontend framework
+- Reviewed features and user stories
+- Decided to break down "chat system" feature into two distinct features
+- Outlined changes needed for user stories
+- Organized and assigned workload for Powerpoint presentation
+- Reviewed prototypes for our app, made by Ravdeep
+
+To-Do
+- Update project proposal and powerpoint slides
+- Write up acceptance criteria
+- Create issues on GitHub for features, user stories, and dev tasks
+- Update GitHub wiki
 ---
 
 

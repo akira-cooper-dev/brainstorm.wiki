@@ -72,4 +72,9 @@ Idea Filtration (Feature 5)
 
 Chat and Session Management (Feature 6) 
 * __View My Chatrooms__: As a user, I want to be able to see all the chat rooms I belong to, so I can easily switch between conversations. (Priority: Medium | Cost Estimate: 2 Days) 
-* __View My Brainstorm Sessions__: As a student, I want to be able to see the results for all past brainstorming sessions, so I can keep a record of activity for group projects. (Priority: Medium | Cost Estimate: 1 Day). 
+* __View My Brainstorm Sessions__: As a student, I want to be able to see the results for all past brainstorming sessions, so I can keep a record of activity for group projects. (Priority: Medium | Cost Estimate: 1 Day).
+
+<br>
+
+### Acceptance Criteria
+To view the acceptance criteria, click [here](https://github.com/nagaokakid/brainstorm/wiki/Acceptance-Criteria).

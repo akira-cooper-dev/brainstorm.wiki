@@ -28,4 +28,27 @@
     > Then the website should display the chat room name and description correctly on the chat room window"
 * Join chat room:
   * Scenario: User wants to join a specific chat room
-    > "Given" 
+    > "Given a guest and I want to join a chat room that my friend created <br>
+    > When I get to the login <br>
+    > Then there will be a form that allows users to enter the invitation code <br>
+    > When I entered the code I got my friend and clicked the `Enter Room` button <br>
+    > Then the website should bring me to the chat room immediately"
+
+# Features 3:
+* Send message in chat room:
+  * Scenario: User wants to send some message in the chat room
+    > "Given a guest and I want to say something in the chat room <br>
+    > When I entered the chat room and clicked on the input section at the bottom of the chat room <br>
+    > When I have entered the message I want to say and I clicked the `Send` button <br>
+    > Then my message should show on the website and all the other group members should receive my message too"
+* Send direct message:
+  * Scenario: User wants to send a message to a specific user
+    > "Given a logged-in user and wanna send a private message to a specific friend <br>
+    > When I selected my friend from the friend list <br>
+    > Then the website should bring up a window that contains the conversation I had with this specific friend <br>
+    > When I typed my message in the input section at the bottom of the window and clicked the `Send` button <br>
+    > Then the website should show my message on the window and my friend should also received the same message"
+
+# Features 4:
+* Create a brainstorm session:
+  * Scenario: 

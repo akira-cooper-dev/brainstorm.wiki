@@ -51,4 +51,21 @@
 
 # Features 4:
 * Create a brainstorm session:
+  * Scenario: Group member wants to create a brainstorm session
+    > "Given a group member and I want to create a brainstorm session in the current chat room <br>
+    > When I clicked on the `Go BrainStorm` button on top of the chat room window <br>
+    > Then the brainstorm will be hosted in that chat room and the time counter will show on the middle top of the chat room window"
+* Generate ideas privately:
+  * Scenario: Sending a private idea during brainstorm session
+    > "Given a shy member and I want to share my idea with anonymous"
+* Set timer:
+  * Scenario: Host wants to have different time limit during brainstorm
+    > "Given a host of the brainstorm session I want to have different time limits on different stages <br>
+    > When I clicked on the `Setting` button on the top right corner of the brainstorm session window <br>
+    > Then the website should pop up a small window that shows all the settings of the brainstorm session <br>
+    > When I clicked on the `Save` button on the bottom of the setting window <br>
+    > Then the brainstorm sessions should update the new changes"
+
+# Features 5:
+* Voting session:
   * Scenario: 

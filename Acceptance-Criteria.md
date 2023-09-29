@@ -88,4 +88,12 @@
 
 # Features 6:
 * View my chat room:
-  *Scenario: 
+  * Scenario: User wants to know how many groups exist on the list
+    > "Given a logged-in user I want to know the number of groups I'm participating <br>
+    > When I clicked on the `Group List` button on the top of the friend list section <br>
+    > Then the website should swap the friend list to a group list and list all the groups I'm in"
+* View My brainstorm session:
+  * Scenario: User wants to know the result of a specific brainstorm session
+    > "Given a logged-in user I want to see the result of a brainstorm session <br>
+    > When I clicked the `View Result` button on the bottom right of the brainstorm session window <br>
+    > Then the website will shows up all the previous brainstorm session history along with the date of the session"

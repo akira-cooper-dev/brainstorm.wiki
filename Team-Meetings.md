@@ -73,7 +73,7 @@ To-Do
     - Tuesday -> presentation slides
     - Wednesday -> everything on GitHub (issues, README, etc.)
 ---
-### Sept 26, 2023 at 7 pm
+#### Sept 26, 2023 at 7 pm
 Attendance: All
 
 Discussion

@@ -90,6 +90,19 @@ To-Do
 - Create issues on GitHub for features, user stories, and dev tasks
 - Update GitHub wiki
 ---
+#### Sept 28, 2023 at 7 pm
+Attendance: All
 
+Discussion
+- Reviewed user stories and dev tasks on GitHub
+- Got rid of duplicate issues
+- Define what we want for acceptance criteria
+- Roland screen shared on Discord to show us how to use Visual Studio
+
+To-Do
+- Finish acceptance criteria
+- Submit powerpoint presentation slides
+- Push project folders to main branch (ui, logic, database)
+---
 
 

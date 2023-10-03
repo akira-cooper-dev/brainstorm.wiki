@@ -104,5 +104,17 @@ To-Do
 - Submit powerpoint presentation slides
 - Push project folders to main branch (ui, logic, database)
 ---
+#### Sept 30, 2023 at 7 pm
+Attendance: All
+
+Discussion
+- Outlined coding style and conventions we want to use for our project
+- Reviewed pull requests
+- DTOs for user login/register will have username, no email
+
+To-Do
+- Work on dev tasks
+---
+
 
 

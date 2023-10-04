@@ -115,6 +115,16 @@ Discussion
 To-Do
 - Work on dev tasks
 ---
+#### Oct 3, 2023 at 8.30 pm
+Attendance: All
 
+Discussion
+- Reviewed pull requests
+- Decided the UI for the main page
+- Learned and added Dockerfile to react project
+
+To-Do
+- Work on the sequence diagram
+---
 
 

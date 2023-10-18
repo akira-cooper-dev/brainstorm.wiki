@@ -115,7 +115,10 @@ Discussion
 To-Do
 - Work on dev tasks
 ---
-#### Oct 3, 2023 at 8.30 pm
+
+# SPRINT 2
+
+#### Oct 3, 2023 at 8:30 pm
 Attendance: All
 
 Discussion
@@ -126,5 +129,63 @@ Discussion
 To-Do
 - Work on the sequence diagram
 ---
+#### Oct 6, 2023 at 8 pm
+Attendance: All
 
+Discussion
+- Outlined the types of unit tests we require for API and Database
+- Reviewed sequence diagrams and added notes
+- Went over rubric for Sprint 2
+- Reviewed structure for DTOs so UI and Logic can work cohesively
+
+To-Do
+- Work on unit tests for Logic layer
+- Work on sequence diagrams (may need more?)
+- Set up meeting with TA for evaluation of Sprint 1
+---
+#### Oct 9, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Went over rubric
+- Details for testing plan document
+- Details for UI color scheme and display
+
+To-Do
+- Create shareable document for testing plan
+- Enable GitHub actions
+- Keep track of time on GitHub issues
+---
+#### Oct 13, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Setup GitHub actions together
+- Proposed minor fixes for UI to API communication
+- Reviewed techniques for testing and debugging on Visual Studio
+- Reviewed docker files and need for Docker Hub later on
+
+To-Do
+- Finish unit tests
+- Finish testing plan
+- Ensure database works correctly
+---
+#### Oct 16, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Need to simplify database to use connection string as a constant, instead of reading a config file (creates problems)
+- Need to clean up non-useful database logic files
+- Went over semi-completed sequence diagrams (looking good!)
+
+To-Do
+- Hardcode connection string for MongoDB connection
+- Provide skeleton for testing plan
+---
+#### Oct 17, 2023 at 8 pm
+Attendance: All
+
+Discussion
+
+To-Do
 

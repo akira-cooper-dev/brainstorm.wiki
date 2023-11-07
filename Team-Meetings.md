@@ -186,6 +186,95 @@ To-Do
 Attendance: All
 
 Discussion
+- Review of sequence diagrams
+- Review of testing plan (are descriptions sufficient?)
+- May need to change cluster for MongoDB since requests (i.e.: login) take awhile to process
+- Went over documentation for .yaml files and docker files
 
 To-Do
+- Finish testing plan
+- Finish setting up CI pipeline
+- Go over sequence diagrams to find missing info
+---
+#### Oct 18, 2023 at 7 pm
+Attendance: All
+
+Discussion
+- Best way to test CI pipeline (may just have to merge with main and attempt build?)
+- Consider changing MongoDB cluster location from Toronto to Iowa (less distance)
+- Create a container for local MongoDB for load balance testing in the future
+
+To-Do
+- Finalize sequence diagrams and upload to GitHub
+- Document bugs as issues on GitHub
+- Test UI and API on all our machines
+---
+
+# SPRINT 3
+
+#### Oct 23, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Review of documentation for creating workflows on github with .yaml files for CD pipeline
+- Went over types of integration tests we need to write
+- Data flow for our last feature (brainstorm session); what is being sent back and forth, in what order?
+
+To-Do
+- Setup GitHub secrets for CD pipeline
+- Write a .yaml file for CD pipeline
+- Fix direct messaging issue (duplicate messages sent to sender causing a rendering error)
+---
+#### Oct 27, 2023 at 2:30 pm
+Attendance: All
+
+Discussion
+- Problems we are facing with .yaml file (file location issues)
+- How to restructure SignalR on the backend to handle direct messaging, to avoid duplicate message distribution
+- Reassigning tasks (Roland will work on CD pipeline, Jackson will work on rendering in UI, Akira will work on local MongoDB, and Rav will assist Jackson with UI)
+
+To-Do
+- Refactor the backend to solve CD pipeline issue
+- Convert JavaScript to TypeScript for UI
+- Assess callbacks used in UI to see if this is causing duplicate message issue
+---
+#### Oct 30, 2023 at 5 pm
+Attendance: All
+
+Discussion
+- Will likely need 3 Docker containers: UI, Backend, and Database (static local MongoDB)
+- What types of libraries we can use for acceptance testing on UI
+- Went over integration tests and ensure adequate test coverage on backend
+
+To-Do
+- Create .yaml file for CD pipeline for UI
+- Create static container for local MongoDB and push to DockerHub
+- Go over documentation for nightmare.js, cucumber.js, and webdriverIO for acceptance testing
+---
+#### Nov 1, 2023 at 6:30 pm
+Attendance: 3/4
+
+Discussion
+- Types of services, data models, DTOs, etc we will need for backend to handle brainstorming session feature
+- Agreed upon structure for DTOs to be used by UI
+
+To-Do
+- Finish integration tests
+- Create appropriate brainstorm feature-related classes to backend
+- Create callback functions in UI for brainstorm feature
+- Fix .yaml file for CD pipeline for UI (what type of deployment for React; use 'npm preview'?)
+---
+#### Nov 6, 2023 at 7:30 pm
+Attendance: 2/4
+
+Discussion
+- How to implement 'join chat room as guest' option in main page
+- Change structure of SignalR hub OR create new controller for guest join?
+- Data model for brainstorm result and when and how it should be stored in database
+
+To-Do
+- Reconvene tomorrow to implement join as guest feature
+- Write integration tests for database CRUD operations (test methods in MongoRepository.cs)
+---
+
 

@@ -14,5 +14,22 @@ To-Do
 - Hold a team meeting to discuss how we should change our project foundation, and set a clear schedule for next week's deadlines
 ---
 
+# Sprint 1 Evaluation 
+
+#### Oct 6, 2023 at 1 pm
+Attendance: All
+
+Discussion
+- Went over work done on Sprint 1
+- TA suggested we use a dev branch
+- Brief overview of project architecture and features
+- No time estimates needed for issues
+
+To-Do
+- Create dev branch
+- Ensure we create issues for bugs in the future
+- Create doc folder in main branch for housing documents
+---
+
 
 

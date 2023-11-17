@@ -276,5 +276,54 @@ To-Do
 - Reconvene tomorrow to implement join as guest feature
 - Write integration tests for database CRUD operations (test methods in MongoRepository.cs)
 ---
+#### Nov 8, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Review and assign current bugs (database MongoDB errors, guest does not appear in chat member list, SignalR disconnect errors in console)
+- Updates needed for diagrams
+- Data flow for brainstorm feature (what's being sent from layer to layer, and in what order?)
+
+To-Do
+- Roland will work on DTOs and services for brainstorm feature, and SignalR tests (backend)
+- Jackson working on primary implementation of brainstorm feature (frontend)
+- Rav is working on component structure for brainstorm feature (frontend)
+- Akira will fix MongoDB errors, finish integration tests for MongoDB on backend, and look into writing acceptance testing for UI (backend + frontend)
+
+---
+
+#### Nov 13, 2023 at 4:30 pm
+Attendance: All
+
+Discussion
+- Decided to use cypress framework for e2e testing via frontend
+- Try to figure out how to use a new library on frontend for simplifying rendering and context
+- Review design changes (color scheme, font, etc) that we want for the frontend
+
+To-Do
+- Roland and Rav will look into using new library for rendering and context
+- Jackson still fixing bugs on frontend (build errors due to some problem in BrainstormPage.tsx file)
+- Akira must complete e2e testing for UI
+
+---
+
+#### Nov 15, 2023 at 6:30 pm
+Attendance: All
+
+Discussion
+- Outline any changes regarding name of HTML elements for UI (Akira needs to know this for e2e testing w/ cypress)
+- Ensure quality of code is in line with rubric requirement
+- Need to start pushing changes into dev branch to prepare for end of Sprint 3
+
+To-Do
+- Akira must finish e2e testing
+- Jackson must clean up code on frontend and ensure UI can be built properly
+- Rav must review the diagrams to ensure they match changes in our project code
+- Roland must complete docker compose file to be used for this sprint
+- Everyone must document their bugs on GitHub
+- Add meeting minutes, create user guide wiki page, and update README instructions before this Friday
+
+---
+
 
 

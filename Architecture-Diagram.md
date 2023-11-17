@@ -1,1 +1,1 @@
-<img width="900" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/750d175c-57f4-4731-bad1-5e081a83cbf4">
+<img width="900" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/750d175c-57f4-4731-bad1-5e081a83cbf4">![]("C:\Users\rfk4p\Downloads\Architecture Diagram (1)\Slide1.jpg")

@@ -31,5 +31,29 @@ To-Do
 - Create doc folder in main branch for housing documents
 ---
 
+# Sprint 3 Evaluation
+
+#### Nov 21, 2023 at 3 pm 
+Attendance: 2/4
+
+Discussion
+- Use SonarCloud for security testing
+- Find consistent color scheme, improve design pattern, make UI more presentable 
+- Add extra features (profile page, edit messages, delete messages, reply to messages)
+- Load balancing should be do-able for our backend framework
+- Use GridFS for storing images on MongoDB
+- Look at packaging conventions online to implement in frontend
+
+To-Do
+- Decide on color scheme and design changes
+- Experiment with CSS changes in frontend
+- Look into SonarCloud
+- Look into load testing
+- Implement new features (if we have time)
+- Look into GridFS
+
+---
+
+
 
 

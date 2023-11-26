@@ -34,7 +34,7 @@ The primary stakeholders for our app are students who are looking to work with o
 6) Chat and Session Management (Priority: Medium | Cost Estimate: 3 Days) 
     - Logged in users will be able to see all the chat rooms they have joined and be able to easily move from one room to another. Also, a history of all the brainstorming sessions for each chat room will be available for viewing. 
 
-7) Non-functional: the ability to respond to 100 users with 1000 requests per minute concurrently 
+7) Non-functional: the ability to respond to 20 users with 200 requests per user per minute (4000 total concurrent requests per minute)
 
 <br>
 

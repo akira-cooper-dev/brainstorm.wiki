@@ -325,5 +325,57 @@ To-Do
 
 ---
 
+# SPRINT 4
+
+#### Nov 20, 2023 at 7 pm
+Attendance: All
+
+Discussion
+- Types of load tests we should have for this sprint
+- UI changes
+- Option to delete messages (a user can only delete their own messages?)
+- Change button layout for brainstorming session
+- Adding comments to code
+
+To-Do
+- Akira and Roland will look into using JMeter for load testing
+- Rav will work on adding comments to code
+- Jackson will play around with UI changes and present to the rest of team before merging these changes
+
+---
+
+#### Nov 23, 2023 at 8:30 pm
+Attendance: All
+
+Discussion
+- Need to meet with TA before end of sprint
+- Akira is having trouble with JMeter; have Roland assist
+- How to integrate SonarCloud scanning into our project
+- Color palettes that we like for the UI
+
+To-Do
+- Set up meeting with TA for next week
+- Create account on SonarCloud, set up GitHub action, and link the project for security scanning
+- Decide on a good color palette for UI
+- Look into necessary plug-ins for JMeter to test our app's instant messaging features
+
+---
+
+#### Nov 27, 2023 at 7 pm
+Attendance: All
+
+Discussion
+- Granted extension for sprint 4 due date; make the most out of the extra time!
+- Questions to ask the TA for evaluation this week
+- Progress for each team member (need help?)
+
+To-Do
+- Review GitHub actions (security scanning is failing on main branch) and issues
+- Integrate delete message sub-feature into the app
+- Start on slides for presentation next week
+
+---
+
+
 
 

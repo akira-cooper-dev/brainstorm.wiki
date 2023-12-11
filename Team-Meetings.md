@@ -376,6 +376,54 @@ To-Do
 
 ---
 
+#### Nov 30, 2023 at 8 pm
+Attendance: All
+
+Discussion
+- Minor changes we want for UI
+- Enough testing?
+- We need to change E2E test cases since the name of some web elements have changed
+
+To-Do
+- Clear database due to schema changes
+- Generate HTML report from JMeter tests
+- Prep app for presentation to TA tomorrow
+- Edit cypress tests for E2E
+- Integrate SonarCloud for security scanning (need to make account and then link GitHub project)
+
+---
+
+#### Dec 4, 2023 at 6 pm
+Attendance: All
+
+Discussion
+- Need unit tests? (none for front-end)
+- Edit JMeter tests so they run successfully
+- Types of topics we want for presentation on Thursday
+
+To-Do
+- Finish presentation slides and assign slides to team members
+- Quickly review release document for next week
+- Make account for each team member for live demo
+
+---
+
+#### Dec 8, 2023 at 8 pm
+Attendance: All
+
+Discussion
+- Discuss what we need for final deliverable
+- Discuss what we need for release document
+
+To-Do
+- Add more tests?
+- Create template for release document
+- Final touches to UI (spelling errors, color schemes, recycle bin?)
+
+---
+
+#### Dec 10, 2023 at 7 pm
+Attendance: All
 
 
 

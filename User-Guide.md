@@ -3,15 +3,16 @@
 <br>
 
 ### Create a Chat Room
-Click on the "Chat Rooms" button on the left navigation bar. At the bottom of the chat list, select "Create Chat Room". You will be given options on customizing the chat room before creating it.
+Click on the chat room icon at the top of the navigation bar. Click the icon to the right of the "Chat Rooms" title to create a new chat room.
 <br>
 <br>
-<img width="960" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/37a3ccfd-4c93-448b-a4e2-fa57985c0ea9">
+![create_chat](https://github.com/nagaokakid/brainstorm/assets/39629729/14fcd9c0-227f-4941-9b70-95a27478bac2)
 <br><br>
 Click "Create" when you're finished to create a new chat room. The new chat room will appear to the left of the chat window.
 <br>
 <br>
-<img width="958" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/92fa097e-8a9c-4775-a633-34faa01c9db1"><br>
+![image5](https://github.com/nagaokakid/brainstorm/assets/39629729/f6e072fd-6daa-4d9d-a463-bdf2f24469df)
+<br>
 
 ---
 
@@ -19,56 +20,85 @@ Click "Create" when you're finished to create a new chat room. The new chat room
 You will need to get the chat room code (6-digit number) from one of the chat room members. Enter the code in the input field at the top and click the "Join" button.
 <br>
 <br>
-<img width="960" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/c6058f13-c7f6-4dae-9e50-c31353823142">
+![joinChatRoom](https://github.com/nagaokakid/brainstorm/assets/39629729/77067bb2-b427-4ff8-9573-4ab77fb4988b)
 
 ---
 
 ### Send a Chat Room Message
-Simply click on the white input box at the bottom, type a message, and click enter.
+Simply click on the blue input box at the bottom, type a message, and click enter.
 <br>
 <br>
-<img width="959" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/320f39db-7f63-4730-98d4-136757c84498">
+![sendChatroomMessage](https://github.com/nagaokakid/brainstorm/assets/39629729/6a44bf42-5ac2-4ab7-a6b3-1675970a037d)
 
 ---
 
 ### Send a Direct Message
-Click on one of the members in the list at the far-right side of the chat room.
+Click on one of the members in the list at the far-right side of the chat room. Enter a message in the box that appears below their name, and then click "Send".
 <br>
 <br>
-<img width="956" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/88b3a93c-255c-45ce-bcf7-9e694895db11"><br><br>
-Enter a message and click "Ok".
+![sendDirectMessage](https://github.com/nagaokakid/brainstorm/assets/39629729/0625c755-e37d-493e-8820-0587e57259dc)
 <br>
 <br>
-<img width="960" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/8400a1df-a2c8-4efa-9cd0-ac95b0f11dfb">
+Click on the envelope icon on the left navigation bar to view your direct messages.
+<br>
+<br>
+![goToDirectMessage](https://github.com/nagaokakid/brainstorm/assets/39629729/4e5a2228-9959-4061-81ef-703f7b1749f5)
 
 ---
 
 ### Brainstorm Session
-To create a brainstorm session, click on the "Create BrainStorm Session" button at the top-right corner of the chat window.
+To create a brainstorm session, click on the "Create Brainstorm Session" button at the top-right corner of the chat window.
 <br><br>
-<img width="957" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/176fb19f-680b-4f26-95e6-30b8dd34170b">
+![createBSSession](https://github.com/nagaokakid/brainstorm/assets/39629729/5b8995c4-4925-4a99-b985-45e08d633570)
 <br><br>
 You can add a title, description, and a timer to determine how long the session will run for. Click "Create" when you're finished to create the session.
 <br><br>
-<img width="959" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/216ce65d-62e4-468f-b657-1875262f8f76">
+![image](https://github.com/nagaokakid/brainstorm/assets/39629729/4c8648c4-14dc-4dc2-9241-4386c8acba1b)
 <br><br>
-You will now enter the brainstorm session you just created. There are four buttons on the bottom-right corner that should be used in order from 1 to 4.
+You will now enter the brainstorm session you just created. When you are ready to start the session, click the green "Start" button at the bottom right corner.
 <br><br>
-<img width="959" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/f2fc935f-beb6-45c7-a561-2f44ced9709f">
+<img width="958" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/0caf788e-974c-44c4-a3b8-101cf1d2b163">
 <br><br>
-Click "Start Session" to begin brainstorming where you can submit ideas in the input box at the bottom. Your own ideas will appear in a separate window. You can remove an idea by clicking on the red "Delete" button beside any idea.
+You may now start typing ideas as per the brainstorming process. You can choose to delete ideas you've submitted by clicking on the red garbage can icon. These ideas will only be revealed to you until the timer runs out or until you click the "End Round" button.
 <br><br>
-![image](https://github.com/nagaokakid/brainstorm/assets/39629729/452a03a7-e603-4c6c-b9b4-6157d05ffcf4)
+<img width="960" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/78f7c51f-553e-44e9-a44f-2066f18ac618">
 <br><br>
-Click "End Round" to complete the round, stopping all participants from adding any more ideas. The session will then enter a voting phase where participants can vote to like and/or dislike any of the ideas put forth as a group.
+When the round ends, all participants will be brought to the voting phase. Click the thumbs up or thumbs down symbol to like or dislike ideas respectively. If you wish to end the voting phase before the timer ends, click the "End Voting" button.
 <br><br>
-<img width="959" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/0177c9bd-6a76-47aa-8766-9050b29ba3e9">
+<img width="959" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/10775408-0869-4d36-8201-3603d7301738">
 <br><br>
-Click "End Voting" to cease the voting phase and poll the results.
+Once the voting phase is over, the results will be polled and shown on the screen. You can choose to conduct additional voting rounds (to narrow down a list of ideas to a smaller length) by clicking on the "Vote Again" button.
 <br><br>
-<img width="959" alt="image" src="https://github.com/nagaokakid/brainstorm/assets/39629729/766e7af4-a8f7-4c65-9260-ba66dbbb998a">
+<img width="960" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/66a399b3-02e8-4e45-b2c9-118a102532c8">
 <br><br>
-Click "Exit" to leave the brainstorming session and bring all participants back to the main page.
+Click the red X symbol at the top left corner to exit the brainstorm session.
+<br><br>
+<img width="960" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/b4a59dd3-b5a4-4661-9f58-07917be8cc26">
+<br><br>
+You can view the brainstorm results in the same chat room window where the session was conducted.
+<br><br>
+<img width="958" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/8274e4a8-ace1-4d37-9811-354b11dcf95c">
+
+---
+
+### Delete Messages
+You can delete your own messages, either in a chat room or direct message correspondence, by simply hovering over a message bubble and clicking the red trash icon.
+<br><br>
+<img width="945" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/d8be2c9b-557e-4f90-b612-bdf7b5542847">
+
+---
+
+### Edit Chat Rooms and User Profile
+To edit a chat room, simply hover over a chat room from the list and click on the edit icon to the right of it.
+<br><br>
+<img width="956" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/2b92a0bc-10c6-4773-88de-4a971af37a09">
+<br><br>
+To edit your user profile, click on your display name at the top right corner of the page.
+<br><br>
+<img width="960" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/68579d41-8660-4488-975e-2acff92ef561">
+
+
+
 
 
 

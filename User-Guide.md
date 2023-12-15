@@ -75,7 +75,7 @@ Click the red X symbol at the top left corner to exit the brainstorm session.
 <br><br>
 <img width="960" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/b4a59dd3-b5a4-4661-9f58-07917be8cc26">
 <br><br>
-You can view the brainstorm results in the same chat room where the session was created.
+You can view the brainstorm session results in the same chat room where the session was created.
 <br><br>
 <img width="958" alt="Untitled" src="https://github.com/nagaokakid/brainstorm/assets/39629729/8274e4a8-ace1-4d37-9811-354b11dcf95c">
 
